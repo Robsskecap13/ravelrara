@@ -1,0 +1,927 @@
+@font-face {
+  font-family: Caveat Brush;
+  src: url(/assets/font/CaveatBrush-Regular.ttf);
+}
+*::before,
+::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: white;
+  font-family: "Rockwell Condensed";
+  height: 100vh;
+  width: 100%;
+  line-height: inherit;
+  overflow-x: hidden;
+}
+
+/* header */
+.header {
+    position: fixed;
+    font-family: "Rockwell Condensed";
+    font-style: normal;
+    font-weight: 400;
+    color: white;
+    background-image: url(/assets/img/bg-ravelrara.png);
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 9999;
+    transition: transform 1s ease, opacity 1s ease;
+}
+
+.header.hide {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+.header .overlap-grup-wraper {
+    padding: 30px 0 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header .overlap-grup-wraper .text-section1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.header .text2 {
+    font-size: 16px;
+    font-family: "Caveat Brush";
+    gap: 20px;
+    bottom: 65px;
+    width: 100%;
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.header .text2 .button-text2 {
+    background-color: #658354;
+    color: white;
+    font-family: "Rockwell Condensed";
+    padding: 10px 50px;
+    border-radius: 15px;
+    border: 1px solid #658354;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+/* sambutan */
+.sambutan {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  max-height: 1080px;
+  background: url('/assets/img/bg-sambutan.png') no-repeat center center;
+  background-size: cover;
+  overflow: hidden;
+}
+.sambutan .batu-kanan-sam {
+  position: absolute;
+  bottom: 0;
+  right: 10%;
+  /* transform: translate(-35%, 0); */
+  z-index: -0;
+}
+.sambutan .batu-kiri-sam {
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  /* transform: translate(35%, 0); */
+  z-index: 1;
+}
+/* tebing */
+
+.sambutan .tebing-kanan-sam {
+  position: absolute;
+  bottom: 0;
+  right: 0%;
+  width: 35%;
+  z-index: 2;
+}
+.sambutan .tebing-kiri-sam {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 35%;
+  z-index: 3;
+}
+
+.sambutan .angsakanan-sam {
+  position: absolute;
+  right: 10%;
+  bottom: 0;
+  z-index: 4;
+}
+.sambutan .angsakiri-sam {
+  position: absolute;
+  left: 10%;
+  bottom: 0;
+  z-index: 5;
+}
+/* KARTU */
+.kartu-sam {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 6;
+}
+
+.kartu-sam img {
+  width: 40vw;
+  max-width: 600px;
+  height: auto;
+}
+
+/* TEKS */
+.text-sam {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #1E1E1E;
+  z-index: 7;
+  font-family: "Rockwell Condensed";
+  width: 100%;
+}
+
+.text-sam h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 2.2vw, 2.5rem);
+  font-weight: bold;
+}
+
+.text-sam p {
+  margin: 5px 0;
+  font-size: clamp(1rem, 1.3vw, 1.4rem);
+}
+
+.text-sam h3 {
+  margin: 0;
+  font-size: clamp(1.2rem, 1.8vw, 2rem);
+  font-weight: normal;
+  color: #658354;
+  font-family: "Caveat Brush";
+}
+
+/* ayat */
+.ayat {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  max-height: 1080px;
+  background: url(/assets/img/bg-sambutan.png);
+  background-size: cover;
+  overflow: hidden;
+}
+.ayat .bgijo-at {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  top: 0;
+  z-index: 0;
+}
+.ayat .people-at {
+  max-width: 100%;
+  height: auto;
+  z-index: 1;
+}
+.ayat .text1-at {
+  position: absolute;
+  left: 43.5%;
+  top: 57%;
+  width: 13%;
+  /* height: auto; */
+  /* max-width: 100%; */
+  text-align: center;
+  /* color: black; */
+  font-family: "Caveat Brush";
+  z-index: 2;
+}
+.ayat .text2-at {
+  position: absolute;
+  /* background-color: aqua; */
+  top: 75%;
+  left: 45%;
+  /* transform: translateX(-50%); */
+  text-align: center;
+  font-family: "Caveat Brush";
+  /* color: black; */
+  padding: 10px;
+  font-size: 120%;
+  z-index: 3;
+}
+/* people */
+.people {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+  max-height: 1080px;
+  background: url('/assets/img/bg-sambutan.png') no-repeat center center;
+  background-size: cover;
+  overflow: hidden;
+}
+.people .batu-kanan-pe {
+  position: absolute;
+  bottom: 0;
+  right: 10%;
+  /* transform: translate(-35%, 0); */
+  z-index: -0;
+}
+.people .batu-kiri-pe {
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  /* transform: translate(35%, 0); */
+  z-index: 1;
+}
+/* tebing */
+
+.people .tebing-kanan-pe {
+  position: absolute;
+  bottom: 0;
+  right: 0%;
+  width: 35%;
+  z-index: 2;
+}
+.people .tebing-kiri-pe {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 35%;
+  z-index: 3;
+}
+
+.people .angsakanan-pe {
+  position: absolute;
+  right: 10%;
+  bottom: 0;
+  z-index: 4;
+}
+.people .angsakiri-pe {
+  position: absolute;
+  left: 10%;
+  bottom: 0;
+  z-index: 5;
+}
+
+.people .people1-pe {
+  position: absolute;
+  left: 20%;
+  top: 10%;
+  height: 80%;
+  z-index: 6;
+}
+.people .people2-pe {
+  position: absolute;
+  right: 20%;
+  height: 80%;
+  top: 10%;
+  z-index: 7;
+} 
+.people .ravel-pe {
+  position: absolute;
+  text-align: center;
+  left: 28%;
+  top: 66%;
+  font-size: 70%;
+  /* transform: translateX(-50%); */
+  z-index: 8;
+}
+.people .rara-pe {
+  position: absolute;
+  text-align: center;
+  right: 27.5%;
+  top: 66%;
+  font-size: 70%;
+  /* transform: translateX(-50%); */
+  z-index: 9;
+}
+
+/* wedding */
+.wedding {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  max-height: 1080px;
+  background: url(/assets/img/bg-sambutan.png);
+  background-size: cover;
+  overflow: hidden;
+}
+.wedding .bgijo-wed {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  top: 0;
+  z-index: 0;
+}
+.wedding .event-wed {
+  position: absolute;
+  top: 3%;
+  left: 48%;
+  font-family: "Rockwell Condensed";
+  color: #ffffff;
+  /* transform: translateX(-50%); */
+  z-index: 1;
+}
+.wedding .isi-wed {
+  position: absolute;
+  top: 8%;
+  left: 33%;
+  /* padding: 300px; */
+  width: 35%;
+  text-align: center;
+  font-family: "Caveat Brush";
+  color: #ffffff;
+  /* transform: translateX(-50%); */
+  z-index: 2;
+}
+.wedding .resepsi-wed {
+  position: absolute;
+  top: 25%;
+  right: 15%;
+  z-index: 3;
+}
+.wedding .pember-wed {
+  position: absolute;
+  top: 25%;
+  left: 15%;
+  z-index: 4;
+}
+.wedding .button1-wed {
+  position: absolute;
+  background-color: #658354;
+  color: white;
+  font-family: "Rockwell Condensed";
+  padding: 10px 50px;
+  border-radius: 15px;
+  border: 1px solid #658354;
+  transform: translateX(-50%);
+  right: 16%;
+  bottom: 12%;
+  z-index: 5;
+}
+.wedding .button2-wed {
+  position: absolute;
+  background-color: #658354;
+  color: white;
+  font-family: "Rockwell Condensed";
+  padding: 10px 50px;
+  border-radius: 15px;
+  border: 1px solid #658354;
+  transform: translateX(50%);
+  left: 16%;
+  bottom: 12%;
+  z-index: 5;
+}
+/* attending */
+.attending {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  max-height: 1080px;
+  background: url('/assets/img/bg-sambutan.png') no-repeat center center;
+  background-size: cover;
+  overflow: hidden;
+}
+.attending .batu-kanan-att {
+  position: absolute;
+  bottom: 0;
+  right: 10%;
+  /* transform: translate(-35%, 0); */
+  z-index: -0;
+}
+.attending .batu-kiri-att {
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  /* transform: translate(35%, 0); */
+  z-index: 1;
+}
+/* tebing */
+
+.attending .tebing-kanan-att {
+  position: absolute;
+  bottom: 0;
+  right: 0%;
+  width: 35%;
+  z-index: 2;
+}
+.attending .tebing-kiri-att {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 35%;
+  z-index: 3;
+}
+
+.attending .angsakanan-att {
+  position: absolute;
+  right: 10%;
+  bottom: 0;
+  z-index: 4;
+}
+.attending .angsakiri-att {
+  position: absolute;
+  left: 10%;
+  bottom: 0;
+  z-index: 5;
+}
+.attending .bg-att {
+  height: auto;
+  width: 30%;
+  max-width: 100%;
+  z-index: 6;
+}
+.attending .text1-att {
+  position: absolute;
+  left: 49%;
+  top: 12%;
+  font-family: "Rockwell Condensed";
+  /* transform: translateX(-50%); */
+  z-index: 7;
+}
+.attending .text2-att {
+  position: absolute;
+  left: 46%;
+  top: 17%;
+  font-family: "Rockwell Condensed";
+  /* transform: translateX(-50%); */
+  z-index: 8;
+}
+.form-att {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  top: 30%;
+  left: 40%;
+  width: 20%;
+  max-width: 500px;
+  z-index: 9;
+}
+
+.input-att {
+  padding: 12px;
+  border: 1px solid #658354;
+  border-radius: 8px;
+  font-family: "Caveat Brush";
+  font-size: 16px;
+}
+
+.btn-att {
+  background-color: #658354;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: "Caveat Brush";
+}
+
+.btn-att:hover {
+  background-color: #658354;
+}
+
+/* gallery */
+.gallery {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  max-height: 1080px;
+  background: url(/assets/img/bg-sambutan.png);
+  background-size: cover;
+  overflow: hidden;
+}
+.gallery .bgijo-ga {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  top: 0;
+  z-index: 0;
+}
+.gallery .title-ga {
+  position: absolute;
+  top: 2%;
+  right: 25%;
+  width: 50%;
+  text-align: center;
+  font-family: "Rockwell Condensed";
+  color: #ffffff;
+  /* transform: translateX(-50%); */
+  z-index: 1;
+}
+.gallery .foto1-ga {
+  position: absolute;
+  top: 10%;
+  left: 13%;
+  width: 17%;
+}
+.gallery .foto2-ga {
+  position: absolute;
+  top: 10%;
+  left: 32%;
+  width: 17%;
+}
+.gallery .foto3-ga {
+  position: absolute;
+  top: 10%;
+  right: 31.8%;
+  width: 17%;
+}
+.gallery .foto4-ga {
+  position: absolute;
+  top: 10%;
+  right: 12.8%;
+  width: 17%;
+}
+.gallery .foto5-ga {
+  position: absolute;
+  bottom: 5%;
+  left: 13%;
+  width: 17%;
+}
+.gallery .foto6-ga {
+  position: absolute;
+  bottom: 5%;
+  left: 32%;
+  width: 17%;
+}
+.gallery .foto7-ga {
+  position: absolute;
+  bottom: 5%;
+  right: 31.8%;
+  width: 17%;
+}
+.gallery .foto8-ga {
+  position: absolute;
+  bottom: 5%;
+  right: 12.8%;
+  width: 17%;
+}
+/* gift */
+.gift {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  max-height: 1080px;
+  background: url('/assets/img/bg-sambutan.png') no-repeat center center;
+  background-size: cover;
+  overflow: hidden;
+}
+.gift .bg-gf {
+  max-width: 100%;
+  width: 40%;
+  height: 80%;
+  z-index: 0;
+}
+.gift .batu-kanan-gf {
+  position: absolute;
+  bottom: 0;
+  right: 10%;
+  /* transform: translate(-35%, 0); */
+  z-index: 1;
+}
+.gift .batu-kiri-gf {
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  /* transform: translate(35%, 0); */
+  z-index: 1;
+}
+/* tebing */
+
+.gift .tebing-kanan-gf {
+  position: absolute;
+  bottom: 0;
+  right: 0%;
+  width: 35%;
+  z-index: 2;
+}
+.gift .tebing-kiri-gf {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 35%;
+  z-index: 3;
+}
+
+.gift .angsakanan-gf {
+  position: absolute;
+  right: 10%;
+  bottom: 0;
+  z-index: 4;
+}
+.gift .angsakiri-gf {
+  position: absolute;
+  left: 10%;
+  bottom: 0;
+  z-index: 5;
+}
+.gift .text1-gf {
+  position: absolute;
+  left: 47.5%;
+  top: 20%;
+  font-family: "Rockwell Condensed";
+  z-index: 7;
+}
+.gift .text2-gf {
+  position: absolute;
+  left: 37.5%;
+  top: 29%;
+  width: 25%;
+  font-family: "Caveat Brush";
+  text-align: center;
+  z-index: 8;
+}
+.gift .button-gf {
+  position: absolute;
+  background-color: #658354;
+  color: white;
+  border: none;
+  left: 45%;
+  top: 45%;
+  padding: 10px 50px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: "Caveat Brush";
+  z-index: 9;
+}
+.popup-gft {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    z-index: 100;
+}
+.popup-gft.active {
+    display: flex;
+}
+.popup-content-gft {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 50%;
+    width: 50%;
+    /* height: 80%; */
+    position: relative;
+    text-align: center;
+}
+.popup-close-gft {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.popup-title-gft {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+.popup-text-gft {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+.popup-banks-gft {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.bank-item-gft {
+    background: #fff8f0;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    width: 250px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.bank-item-gft img {
+    max-width: 100px;
+    height: auto;
+    margin-bottom: 10px;
+}
+.bank-number-gft {
+    color: black;
+    font-weight: bold;
+}
+.copy-btn-gft {
+    margin-top: 8px;
+    padding: 5px 15px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.copy-btn-gft:hover {
+    background: #333;
+}
+
+/* wishes */
+.wishes {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  max-height: 1080px;
+  background: url(/assets/img/bg-sambutan.png);
+  background-size: cover;
+  overflow: hidden;
+}
+.wishes .bgijo-w {
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+  top: 0;
+  z-index: 0;
+}
+.title-w {
+  text-align: center;
+  font-family: "Rockwell Condensed";
+  font-size: 2rem;
+  color: #ffffff;
+  z-index: 1;
+  position: relative;
+}
+
+.subtitle-w {
+  text-align: center;
+  font-size: 1rem;
+  color: #ffffff;
+  margin-bottom: 1.5rem;
+  z-index: 1;
+  position: relative;
+}
+
+
+.form-w {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  z-index: 1;
+  position: relative;
+}
+
+.input-w,
+.textarea-w {
+  padding: 0.75rem 1rem;
+  border: 1px solid #888;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+  font-family: "Rockwell Condensed";
+  box-sizing: border-box;
+}
+
+.textarea-w {
+  min-height: 150px;
+  resize: none;
+}
+
+.btn-w {
+  padding: 0.75rem;
+  background-color: #658354;
+  border: none;
+  color: white;
+  border-radius: 25px;
+  font-family: "Caveat Brush";
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+
+.messages-w {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  font-family: "Caveat Brush";
+  color: #ffffff;
+  margin-top: 2rem;
+  z-index: 1;
+  position: relative;
+}
+
+.card-w {
+  background: none;
+  padding: 1rem;
+  border-radius: 10px;
+  max-width: 300px;
+  flex: 1 1 300px;
+}
+
+.name-w {
+  /* font-weight: bold; */
+  margin-bottom: 0.5rem;
+}
+
+.message-w {
+  font-size: 0.9rem;
+}
+/* thankyou */
+.thankyou {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  max-height: 1080px;
+  background: url('/assets/img/bg-sambutan.png') no-repeat center center;
+  background-size: cover;
+  overflow: hidden;
+}
+.thankyou .bg-ty {
+  position: absolute;
+  top: 10%;
+  left: 32%;
+  z-index: 0;
+}
+.thankyou .batu-kanan-ty {
+  position: absolute;
+  bottom: 0;
+  right: 10%;
+  z-index: 1;
+}
+.thankyou .batu-kiri-ty {
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  z-index: 1;
+}
+/* tebing */
+
+.thankyou .tebing-kanan-ty {
+  position: absolute;
+  bottom: 0;
+  right: 0%;
+  width: 35%;
+  z-index: 2;
+}
+.thankyou .tebing-kiri-ty {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 35%;
+  z-index: 3;
+}
+
+.thankyou .angsakanan-ty {
+  position: absolute;
+  right: 10%;
+  bottom: 0;
+  z-index: 4;
+}
+.thankyou .angsakiri-ty {
+  position: absolute;
+  left: 10%;
+  bottom: 0;
+  z-index: 5;
+}
+.thankyou .rec-ty {
+  max-width: 100%;
+  height: 50%;
+  width: 30%;
+}
+.thankyou .text-ty {
+  position: absolute;
+  left: 48%;
+  top: 45%;
+  z-index: 7;
+} 

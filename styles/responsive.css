@@ -1,0 +1,762 @@
+/* =======================
+   DESKTOP BESAR (≥1200px)
+========================== */
+@media screen and (min-width: 1200px) {
+  .sambutan {
+    height: 100vh;
+  }
+
+  .sambutan .tebing-kanan-sam,
+  .sambutan .tebing-kiri-sam {
+    width: 35%;
+  }
+
+  .sambutan .batu-kanan-sam,
+  .sambutan .batu-kiri-sam {
+    transform: translateX(50%, -50%);
+  }
+
+  .sambutan .angsakanan-sam,
+  .sambutan .angsakiri-sam {
+    bottom: 0;
+  }
+
+  .kartu-sam img {
+    width: 40vw;
+  }
+}
+
+/* =======================
+   TABLET (768px – 1199px)
+========================== */
+@media screen and (max-width: 1199px) and (min-width: 768px) {
+  .sambutan {
+    height: 100vh;
+  }
+
+  .sambutan .tebing-kanan-sam,
+  .sambutan .tebing-kiri-sam {
+    width: 40%;
+  }
+
+  .sambutan .batu-kanan-sam {
+    transform: translate(-20%, 0);
+  }
+
+  .sambutan .batu-kiri-sam {
+    transform: translate(20%, 0);
+  }
+
+  .sambutan .angsakanan-sam,
+  .sambutan .angsakiri-sam {
+    bottom: 3%;
+  }
+
+  .kartu-sam img {
+    width: 55vw;
+  }
+
+  .text-sam h2 {
+    font-size: clamp(1.6rem, 2vw, 2rem);
+  }
+
+  .text-sam p {
+    font-size: clamp(0.9rem, 1.1vw, 1.2rem);
+  }
+
+  .text-sam h3 {
+    font-size: clamp(1.1rem, 1.6vw, 1.8rem);
+  }
+}
+
+/* =======================
+   HP (≤767px)
+========================== */
+@media screen and (max-width: 767px) {
+  .sambutan {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .sambutan .tebing-kanan-sam,
+  .sambutan .tebing-kiri-sam {
+    width: 50%;
+  }
+
+  .sambutan .batu-kanan-sam {
+    transform: translate(-10%, 0);
+  }
+
+  .sambutan .batu-kiri-sam {
+    transform: translate(10%, 0);
+  }
+
+  .sambutan .angsakanan-sam,
+  .sambutan .angsakiri-sam {
+    bottom: 5%;
+    width: 20%;
+  }
+
+  .kartu-sam img {
+    width: 75vw;
+  }
+
+  .text-sam {
+    width: 90%;
+  }
+
+  .text-sam h2 {
+    font-size: clamp(1.4rem, 4vw, 1.8rem);
+  }
+
+  .text-sam p {
+    font-size: clamp(0.8rem, 3.5vw, 1rem);
+  }
+
+  .text-sam h3 {
+    font-size: clamp(1rem, 4vw, 1.4rem);
+  }
+}
+
+/* ayat */
+@media (max-width: 600px) {
+    .ayat {
+        height: 100vh;
+    }
+    .ayat .bgijo-at {
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+    .ayat .people-at {
+      top: -5%;
+      left: -18%;
+      width: 100%;
+      height: 80%;
+    }
+    .ayat .text1-at {
+        bottom: 0%;
+        width: 38%;
+        left: 30%;
+        font-size: 1rem;
+    }
+    .ayat .text2-at {
+        top: 70%;
+        left: 34%;
+    }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+    .ayat {
+        height: 100vh;
+    }
+    .ayat .bgijo-at {
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+    .ayat .people-at{
+      left: 25%;
+      top: -11%;
+    }
+    .ayat .text1-at {
+        bottom: 0;
+        width: 30%;
+        left: 35%;
+    }
+    .ayat .text2-at {
+        top: 70%;
+        font-size: 1rem;
+    }
+}
+@media (min-width: 1025px) {
+    .ayat {
+        height: 100vh;
+    }
+    .ayat .bgijo-at {
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+    .ayat .text1-at {
+        bottom: 0;
+    }
+    .ayat .text2-at {
+        top: 70%;
+    }
+}
+
+/* people */
+@media (min-width: 1025px) {
+  .people {
+    height: 100vh;
+  }
+
+  .people .tebing-kanan-pe,
+  .people .tebing-kiri-pe {
+    width: 35%;
+  }
+
+  .people .batu-kanan-pe,
+  .people .batu-kiri-pe {
+    transform: translateX(50%, -50%);
+  }
+
+  .people .angsakanan-pe,
+  .people .angsakiri-pe {
+    bottom: 0;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .people {
+    height: 100vh;
+  }
+
+  .people .tebing-kanan-pe,
+  .people .tebing-kiri-pe {
+    width: 40%;
+  }
+
+  .people .batu-kanan-pe {
+    transform: translate(-20%, 0);
+  }
+
+  .people .batu-kiri-pe {
+    transform: translate(20%, 0);
+  }
+
+  .people .angsakanan-pe,
+  .people .angsakiri-pe {
+    bottom: 3%;
+  }
+
+  .people .ravel-pe {
+    left: 30%;
+  }
+  .people .rara-pe {
+    right: 30%;
+  }
+}
+
+@media (max-width: 600px) {
+  .people {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .people .tebing-kanan-pe,
+  .people .tebing-kiri-pe {
+    width: 50%;
+  }
+
+  .people .batu-kanan-pe {
+    transform: translate(-10%, 0);
+  }
+
+  .people .batu-kiri-pe {
+    transform: translate(10%, 0);
+  }
+
+  .people .angsakanan-pe,
+  .people .angsakiri-pe {
+    bottom: 5%;
+    width: 20%;
+  }
+
+  .people .people1-pe {
+    height: 50%;
+    top: 0;
+    left: 18%;
+  }
+  .people .ravel-pe {
+    top: 35%;
+    left: 35%;
+    font-size: 0.6rem;
+  }
+  .people .people2-pe {
+    height: 50%;
+    top: 45%;
+    right: 18%;
+  }
+  .people .rara-pe{
+    top: 80%;
+    right: 33%;
+    font-size: 0.6rem;
+  }
+}
+
+/* wedding */
+@media (max-width: 600px) {
+    .wedding {
+        height: 135vh;
+    }
+    .wedding .bgijo-wed {
+    height: 135vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    }
+    .wedding .event-wed {
+    top: 3%;
+    left: 40%;
+    width: 30%;
+    }
+    .wedding .isi-wed {
+    top: 6%;
+    left: 15%;
+    width: 70%;
+
+    }
+    .wedding .resepsi-wed {
+    top: 20%;
+    right: 20%;
+    width: 60%;
+    }
+    .wedding .button1-wed {
+    bottom: 50%;
+    padding: 7px 40px; 
+    right: 17%;
+    }
+    .wedding .pember-wed {
+    width: 60%;
+    left: 20%;
+    top: 55%;
+    }
+    .wedding .button2-wed {
+      bottom: 15%;
+      padding: 7px 40px;
+      left: 17%;
+    }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+    .wedding {
+        height: 100vh;
+    }
+    .wedding .bgijo-wed {
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+    .wedding .event-wed {
+    font-size: 1rem;
+    left: 47%;
+    }
+    .wedding .isi-wed {
+    font-size: 1rem;
+    left: 33%;
+    }
+    .wedding .button1-wed{
+    right: 16%;
+    }
+    .wedding .button2-wed{
+      left: 16%;
+    }
+}
+@media (min-width: 1025px) {
+    .wedding {
+        height: 100vh;
+    }
+    .wedding .bgijo-wed {
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+    .wedding .text1-wed {
+        bottom: 0;
+    }
+    .wedding .text2-wed {
+        top: 69%;
+    }
+}
+/* attending */
+@media (min-width: 1025px) {
+  .attending {
+    height: 100vh;
+  }
+
+  .attending .tebing-kanan-att,
+  .attending .tebing-kiri-att {
+    width: 35%;
+  }
+
+  .attending .batu-kanan-att,
+  .attending .batu-kiri-att {
+    transform: translateX(50%, -50%);
+  }
+
+  .attending .angsakanan-att,
+  .attending .angsakiri-att {
+    bottom: 0;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .attending {
+    height: 100vh;
+  }
+
+  .attending .tebing-kanan-att,
+  .attending .tebing-kiri-att {
+    width: 40%;
+  }
+
+  .attending .batu-kanan-att {
+    transform: translate(-20%, 0);
+  }
+
+  .attending .batu-kiri-att {
+    transform: translate(20%, 0);
+  }
+
+  .attending .angsakanan-att,
+  .attending .angsakiri-att {
+    bottom: 3%;
+  }
+  .attending .bg-att{
+    width: 40%;
+  }
+  .attending .text1-att {
+    font-size: 1rem;
+    left: 49%;
+  }
+  .attending .text2-att{
+    font-size: 1rem;
+    left: 46%;
+  }
+  .attending .form-att{
+    width: 30%;
+    left: 35%;
+  }
+
+}
+
+@media (max-width: 600px) {
+  .attending {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .attending .tebing-kanan-att,
+  .attending .tebing-kiri-att {
+    width: 50%;
+  }
+
+  .attending .batu-kanan-att {
+    transform: translate(-10%, 0);
+  }
+
+  .attending .batu-kiri-att {
+    transform: translate(10%, 0);
+  }
+
+  .attending .angsakanan-att,
+  .attending .angsakiri-att {
+    bottom: 5%;
+    width: 20%;
+  }
+  .attending .bg-att {
+    width: 100%;
+    height: 90%;
+  }
+  .attending .text1-att {
+    top: 10%;
+    left: 45%;
+    font-size: 1rem;
+  }
+  .attending .text2-att {
+    top: 15%;
+    left: 37%;
+  }
+  .attending .form-att{ 
+  top: 30%;
+  left: 15%;
+  width: 70%;
+  }
+}
+/* gallery */
+@media (max-width: 600px) {
+    .gallery {
+      height: 135vh;
+    }
+    .gallery .bgijo-ga {
+    height: 135vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    }
+    .gallery .title-ga{
+    font-size: 1rem;
+    }
+    .gallery .foto1-ga{
+      width: 35%;
+      left: 10%;
+    }
+    .gallery .foto2-ga{
+      width: 35%;
+      left: 55%;
+    }
+    .gallery .foto3-ga{
+      width: 35%;
+      right: 10%;
+      top: 29.4%;
+    }
+    .gallery .foto4-ga{
+      width: 35%;
+      right: 55%;
+      top: 33%;
+    }
+    .gallery .foto5-ga{
+      width: 35%;
+      bottom: 34%;
+      left: 55%;
+    }
+    .gallery .foto6-ga{
+      width: 35%;
+      bottom: 30.4%;
+      left: 10%;
+    }
+    .gallery .foto7-ga{
+      width: 35%;
+      bottom: 12%;
+      right: 55%;
+    }
+    .gallery .foto8-ga{
+      width: 35%;
+      bottom: 12%;
+      right: 10%;
+    }
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+    .gallery {
+        height: 100vh;
+    }
+    .gallery .bgijo-ga {
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+    .gallery .title-ga{
+      font-size: 1rem;
+    }
+    .gallery .foto1-ga{
+      top: 15%;
+    }
+    .gallery .foto2-ga{
+      top: 15%;
+    }
+    .gallery .foto3-ga{
+      top: 15%;
+    }
+    .gallery .foto4-ga{
+      top: 15%;
+    }
+    .gallery .foto5-ga{
+      bottom: 15%;
+    }
+    .gallery .foto6-ga{
+      bottom: 15%;
+    }
+    .gallery .foto7-ga{
+      bottom: 15%;
+    }
+    .gallery .foto8-ga{
+      bottom: 15%;
+    }
+}
+@media (min-width: 1025px) {
+    .gallery {
+        height: 100vh;
+    }
+    .gallery .bgijo-ga {
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+}
+/* gift */
+@media (min-width: 1025px) {
+  .gift {
+    height: 100vh;
+  }
+
+  .gift .tebing-kanan-gf,
+  .gift .tebing-kiri-gf {
+    width: 35%;
+  }
+
+  .gift .batu-kanan-gf,
+  .gift .batu-kiri-gf {
+    transform: translateX(50%, -50%);
+  }
+
+  .gift .angsakanan-gf,
+  .gift .angsakiri-gf {
+    bottom: 0;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .gift {
+    height: 100vh;
+  }
+
+  .gift .tebing-kanan-gf,
+  .gift .tebing-kiri-gf {
+    width: 40%;
+  }
+
+  .gift .batu-kanan-gf {
+    transform: translate(-20%, 0);
+  }
+
+  .gift .batu-kiri-gf {
+    transform: translate(20%, 0);
+  }
+
+  .gift .angsakanan-gf,
+  .gift .angsakiri-gf {
+    bottom: 3%;
+  }
+  .gift .bg-gf{
+    width: 40%;
+  }
+  .gift .button-gf{
+    top: 50%;
+  }
+
+}
+
+@media (max-width: 600px) {
+  .gift {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .gift .tebing-kanan-gf,
+  .gift .tebing-kiri-gf {
+    width: 50%;
+  }
+
+  .gift .batu-kanan-gf {
+    transform: translate(-10%, 0);
+  }
+
+  .gift .batu-kiri-gf {
+    transform: translate(10%, 0);
+  }
+
+  .gift .angsakanan-gf,
+  .gift .angsakiri-gf {
+    bottom: 5%;
+    width: 20%;
+  }
+  .gift .bg-gf {
+    width: 100%;
+  }
+  .gift .text1-gf{
+    top: 30%;
+    left: 42%;
+  }
+  .gift .text2-gf{
+    top: 35%;
+    left: 15%;
+    width: 70%;
+  }
+  .gift .button-gf{
+    top: 55%;
+    left: 35%;
+  }
+  /* .popup-banks-gft { 
+  flex-direction: column; align-items: center; 
+}
+  .bank-item-gft {
+  width: 100%; max-width: 300px; 
+} */
+}
+
+/* thankyou */
+
+@media (min-width: 1025px) {
+  .thankyou {
+    height: 100vh;
+  }
+
+  .thankyou .tebing-kanan-ty,
+  .thankyou .tebing-kiri-ty {
+    width: 35%;
+  }
+
+  .thankyou .batu-kanan-ty,
+  .thankyou .batu-kiri-ty {
+    transform: translateX(50%, -50%);
+  }
+
+  .thankyou .angsakanan-ty,
+  .thankyou .angsakiri-ty {
+    bottom: 0;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .thankyou {
+    height: 100vh;
+  }
+
+  .thankyou .tebing-kanan-ty,
+  .thankyou .tebing-kiri-ty {
+    width: 40%;
+  }
+
+  .thankyou .batu-kanan-ty {
+    transform: translate(-20%, 0);
+  }
+
+  .thankyou .batu-kiri-ty {
+    transform: translate(20%, 0);
+  }
+
+  .thankyou .angsakanan-ty,
+  .thankyou .angsakiri-ty {
+    bottom: 3%;
+  }
+  .gift .bg-ty{
+    width: 40%;
+  }
+
+}
+
+@media (max-width: 600px) {
+  .thankyou {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .thankyou .tebing-kanan-ty,
+  .thankyou .tebing-kiri-ty {
+    width: 50%;
+  }
+
+  .thankyou .batu-kanan-ty {
+    transform: translate(-10%, 0);
+  }
+
+  .thankyou .batu-kiri-ty {
+    transform: translate(10%, 0);
+  }
+
+  .thankyou .angsakanan-ty,
+  .thankyou .angsakiri-ty {
+    bottom: 5%;
+    width: 20%;
+  }
+  .thankyou .text-ty{
+    top: 45%;
+    left: 44%;
+
+  }
+  .thankyou .rec-ty{
+    top: 30%;
+    width: 90%;
+    height: 100%;
+  }
+}
